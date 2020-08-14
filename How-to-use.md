@@ -7,7 +7,7 @@ backing up its rootfs. But that's too much work to do.
 Easiest ways to get a rootfs:
 
 1. `debootstrap`: Downloads and installs packages inside a folder
-2. `kali-vmdk2tar` + `kalistrap`: Convert official Kali OVI package to `tar.zst` images, then extract them to desired directory.
+2. `kali-vmdk2tar` + `kali-tar2rootfs`: Convert official Kali OVI package to `tar.zst` images, then extract them to desired directory.
 
 ### Using debootstrap
 You should have an empty directory/mounted partition ready for chroot environment bootstrapping (for example `/kali`).
