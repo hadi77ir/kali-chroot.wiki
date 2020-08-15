@@ -29,6 +29,8 @@ First, you have to ensure that you have installed QEMU and have a Linux kernel w
 After that, download the latest OVA under "Kali Linux VirtualBox Images" section from [this page](https://www.offensive-security.com/kali-linux-vm-vmware-virtualbox-image-download/).  
 **NOTE:** Only OVA files are supported and Multi-part VMDK images available as "Kali Linux VMWare Images" have not been tested and may not work. 
 
+**NOTE:** Both `kali-vmdk2tar` and `kali-tar2rootfs` are time consuming and each may take up to 5 minutes or more (depending on the system specs and the storage type). Please be patient while they're running. Also, both are Work-in-progress and still don't have a "setup/teardown" model, so if you press Ctrl-C the script can't revert things it has done, such as loading the NBD module, disconnecting the NBD device, etc. Use at your own risk.
+
 After downloading OVA file, you should extract it using `tar` or any other tool of choice to get the `.vmdk` disk image out of it.
 ```
 $ tar xvf kali-linux-2020.2a-vbox-amd64.ova
